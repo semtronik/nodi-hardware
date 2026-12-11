@@ -1,9 +1,9 @@
 # link-mod-lr-brd
 
-LoRa interface module of the **Link** platform. Plugged onto the base board,
-it makes a Link-LR: a LoRa P2P radio on 868/915 MHz.
+LoRa interface module of the **Nodi** platform. Plugged onto the base board,
+it makes a Nodi-LR: a LoRa P2P radio on 868/915 MHz.
 
-Part of [`link-hardware`](../../README.md). See the repository README for
+Part of [`nodi-hardware`](../../README.md). See the repository README for
 naming, versioning and release conventions.
 
 ## Design
@@ -22,7 +22,7 @@ through a u.FL to SMA pigtail to the enclosure.
 | Ref | Role |
 |---|---|
 | J2 | To the base board's J3: power (`+3V3`, `+VSYS`, `+VNR`), I²C and the eight module I/Os `IO_MOD01`–`IO_MOD08`, which carry the radio's SPI and control lines |
-| J1, J3 | 1×8 sockets, 2.54 mm — not fitted on the Link-LR |
+| J1, J3 | 1×8 sockets, 2.54 mm — not fitted on the Nodi-LR |
 
 J2 mates with the base's J3, **the platform contract**: its pinout, the
 mounting footprint and the 60 × 50 mm outline are what every interface

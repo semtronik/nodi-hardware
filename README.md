@@ -1,25 +1,25 @@
-# link-hardware
+# nodi-hardware
 
-![Link-LR with the cover off: base board, LoRa module plugged on top, 18650 cell](https://raw.githubusercontent.com/semtronik/link/main/link-lr/images/link-lr_interieur.jpg)
+![Nodi-LR with the cover off: base board, LoRa module plugged on top, 18650 cell](https://raw.githubusercontent.com/semtronik/nodi/main/nodi-lr/images/nodi-lr_interieur.jpg)
 
-Hardware design sources for the **Link** platform: a common ESP32-S3 base
+Hardware design sources for the **Nodi** platform: a common ESP32-S3 base
 board paired with interchangeable interface modules, in a shared MJF
 enclosure.
 
 | Product | Interface | Status |
 |---|---|---|
-| **Link-LR** | LoRa P2P, 868/915 MHz | first product |
-| **Link-485** | RS485 | planned |
+| **Nodi-LR** | LoRa P2P, 868/915 MHz | first product |
+| **Nodi-485** | RS485 | planned |
 
 > **Current revisions** — base board `0.2.0`, LoRa module `0.2.0`,
 > enclosure `0.1.0`. Both boards are validated on the bench; the enclosure
 > sources are those of the first print.
 
 This repository holds the design sources. The desktop application lives in
-[`link-studio`](https://github.com/semtronik/link-studio), the device firmware
-in [`link-firmware`](https://github.com/semtronik/link-firmware), and the
+[`nodi-studio`](https://github.com/semtronik/nodi-studio), the device firmware
+in [`nodi-firmware`](https://github.com/semtronik/nodi-firmware), and the
 product overview and device↔app protocol in
-[`link`](https://github.com/semtronik/link).
+[`nodi`](https://github.com/semtronik/nodi).
 
 ## Layout
 
@@ -35,7 +35,7 @@ its `outputs/` — so it could be extracted into a standalone repository
 without losing anything.
 
 Top-level folders name a **discipline**, not an artifact type: one discipline
-can produce several types (`mechanical/` will also hold the front faces).
+can produce several types.
 Folder names are free to change; the tokens in file names are not.
 
 ## Setup
@@ -54,16 +54,17 @@ Every file is fully qualified, so it can be sent to a fab or a printer on its
 own and still say what it is:
 
 ```
-link-<artifact>[-<variant>]-<type>
+nodi-<artifact>[-<variant>]-<type>
 ```
 
 | Token | Meaning |
 |---|---|
 | `-brd` | Printed circuit board (KiCad project) |
 | `-case` | Enclosure (Fusion 360) |
-| `-face` | PET front face (artwork + cutting) |
 
-So `link-mod-lr-brd` is the LoRa interface module board, and
+Revisions made before the range was named Nodi keep the `link-` prefix,
+printed on their silkscreen; each artifact takes `nodi-` at its next
+revision. So `link-mod-lr-brd` is the LoRa interface module board, and
 `link-case-top-v0.1.0.step` is the top half of version 0.1.0 of the
 enclosure.
 

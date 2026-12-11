@@ -1,10 +1,10 @@
 # link-base-brd
 
-Base board of the **Link** platform: MCU, display, power and battery
+Base board of the **Nodi** platform: MCU, display, power and battery
 management. It carries no field interface of its own — that is the job of the
-interface module it hosts, which makes the same base a Link-LR or a Link-485.
+interface module it hosts, which makes the same base a Nodi-LR or a Nodi-485.
 
-Part of [`link-hardware`](../../README.md). See the repository README for
+Part of [`nodi-hardware`](../../README.md). See the repository README for
 naming, versioning and release conventions.
 
 ## Design
