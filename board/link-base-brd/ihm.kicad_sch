@@ -110,6 +110,17 @@
 					(justify left)
 				)
 			)
+			(property "LCSC" "C14663"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "cap capacitor"
 				(at 0 0 0)
 				(show_name no)
@@ -287,6 +298,17 @@
 					(justify left)
 				)
 			)
+			(property "LCSC" "C15850"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "cap capacitor"
 				(at 0 0 0)
 				(show_name no)
@@ -441,6 +463,17 @@
 			)
 			(property "Manufacturer PN" "52271-0679"
 				(at 11.43 -16.764 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "LCSC" "C293742"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -694,6 +727,17 @@
 						(size 1.27 1.27)
 					)
 					(justify top)
+				)
+			)
+			(property "LCSC" "C505102"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 				)
 			)
 			(symbol "54132-4062_1_1"
@@ -1554,6 +1598,17 @@
 					(justify left top)
 				)
 			)
+			(property "LCSC" "C236266"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "CAT4104V-GT3_1_1"
 				(rectangle
 					(start -10.16 6.35)
@@ -1962,6 +2017,17 @@
 					)
 				)
 			)
+			(property "LCSC" "C22978"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "R res resistor"
 				(at 0 0 0)
 				(show_name no)
@@ -2037,7 +2103,7 @@
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
-			(in_pos_files yes)
+			(in_pos_files no)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "TP"
 				(at 0 5.334 0)
@@ -2071,7 +2137,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "~"
 				(at 0 -9.652 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -5998,7 +6064,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "081d7d07-8045-4a76-8cb7-e20d3bc3f26e")
-		(property "Reference" "#PWR088"
+		(property "Reference" "#PWR88"
 			(at 156.21 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -6010,7 +6076,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 158.4269 85.09 0)
+			(at 157.3386 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6058,7 +6124,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR088")
+					(reference "#PWR88")
 					(unit 1)
 				)
 			)
@@ -6077,7 +6143,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0c205550-539a-4087-aafc-9ea0bcbac0eb")
-		(property "Reference" "#PWR090"
+		(property "Reference" "#PWR90"
 			(at 124.46 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -6137,7 +6203,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR090")
+					(reference "#PWR90")
 					(unit 1)
 				)
 			)
@@ -6155,7 +6221,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0ecd5c2c-6bc9-4882-bf42-6c7b6557af42")
-		(property "Reference" "#PWR095"
+		(property "Reference" "#PWR95"
 			(at 166.37 223.52 0)
 			(hide yes)
 			(show_name no)
@@ -6215,7 +6281,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR095")
+					(reference "#PWR95")
 					(unit 1)
 				)
 			)
@@ -6320,6 +6386,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 166.37 212.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1bff8d23-8963-4767-9cbb-fa362ab3a904")
 		)
@@ -6343,7 +6420,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "2ec0c151-52c0-4a85-937a-2627eae477a7")
 		(property "Reference" "TP24"
@@ -6378,7 +6455,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 137.16 135.382 0)
 			(hide yes)
 			(show_name no)
@@ -6423,7 +6500,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2efd1fe8-cf9c-4432-a0cd-62a17641136d")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR82"
 			(at 328.93 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -6483,7 +6560,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR082")
+					(reference "#PWR82")
 					(unit 1)
 				)
 			)
@@ -6497,7 +6574,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "38d5b0fb-7da2-484c-944e-e93fc41f0d4c")
 		(property "Reference" "TP27"
@@ -6532,7 +6609,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 124.46 89.662 0)
 			(hide yes)
 			(show_name no)
@@ -6578,7 +6655,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4af10003-9163-4a4e-81b8-5de5a74caf0f")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR87"
 			(at 340.36 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -6638,7 +6715,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR087")
+					(reference "#PWR87")
 					(unit 1)
 				)
 			)
@@ -6652,7 +6729,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "65f63612-2c51-4ecc-8b6d-2150c5dac753")
 		(property "Reference" "TP15"
@@ -6687,7 +6764,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 355.6 78.232 0)
 			(hide yes)
 			(show_name no)
@@ -6729,7 +6806,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "6da341e7-1f57-4066-ba39-1280ee4106ca")
 		(property "Reference" "TP26"
@@ -6764,7 +6841,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 149.86 135.382 0)
 			(hide yes)
 			(show_name no)
@@ -6923,7 +7000,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7a7e20a7-a860-4ad7-a963-c6adb9505e8f")
-		(property "Reference" "#PWR092"
+		(property "Reference" "#PWR92"
 			(at 156.21 156.21 0)
 			(hide yes)
 			(show_name no)
@@ -6935,7 +7012,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 157.3386 156.21 90)
+			(at 158.75 156.21 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6983,7 +7060,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR092")
+					(reference "#PWR92")
 					(unit 1)
 				)
 			)
@@ -7001,7 +7078,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7e679eac-8c12-4e2a-8608-a2bd7455626d")
-		(property "Reference" "#PWR097"
+		(property "Reference" "#PWR97"
 			(at 171.45 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -7061,7 +7138,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR097")
+					(reference "#PWR97")
 					(unit 1)
 				)
 			)
@@ -7078,7 +7155,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8243db50-a810-48ba-a5dd-4b4437003ac8")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR83"
 			(at 88.9 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7138,7 +7215,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR083")
+					(reference "#PWR83")
 					(unit 1)
 				)
 			)
@@ -7152,7 +7229,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "84082e44-53bd-4f77-bcac-6e2b694ab978")
 		(property "Reference" "TP28"
@@ -7187,7 +7264,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 156.21 234.442 0)
 			(hide yes)
 			(show_name no)
@@ -7233,7 +7310,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "86b50a51-ef27-475e-8e34-76f9b642aa3c")
-		(property "Reference" "#PWR098"
+		(property "Reference" "#PWR98"
 			(at 177.8 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -7293,7 +7370,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR098")
+					(reference "#PWR98")
 					(unit 1)
 				)
 			)
@@ -7311,7 +7388,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "885f2e4b-2449-4a5b-87d0-31b9f65e763a")
-		(property "Reference" "#PWR086"
+		(property "Reference" "#PWR86"
 			(at 156.21 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7323,7 +7400,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 158.4269 59.69 0)
+			(at 157.3386 59.69 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7371,7 +7448,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR086")
+					(reference "#PWR86")
 					(unit 1)
 				)
 			)
@@ -7385,7 +7462,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "97550b6c-f790-4d95-a328-1d8562fba71f")
 		(property "Reference" "TP25"
@@ -7420,7 +7497,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 143.51 135.382 0)
 			(hide yes)
 			(show_name no)
@@ -7553,6 +7630,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 128.27 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "3e09e96c-9716-4c6c-bd62-6605327afc83")
 		)
@@ -7660,6 +7748,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C293742"
+			(at 280.67 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c40f2fcd-a0d0-4668-93a0-105addb09262")
 		)
@@ -7705,7 +7804,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b6df0a52-b2d8-42cf-92e9-281942d7fdc3")
-		(property "Reference" "#PWR089"
+		(property "Reference" "#PWR89"
 			(at 312.42 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -7717,7 +7816,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 312.42 91.5814 90)
+			(at 312.42 90.4931 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7765,7 +7864,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR089")
+					(reference "#PWR89")
 					(unit 1)
 				)
 			)
@@ -7779,7 +7878,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "bd18ec84-559d-4377-9c24-bda6c6fbca25")
 		(property "Reference" "TP14"
@@ -7814,7 +7913,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 349.25 78.232 0)
 			(hide yes)
 			(show_name no)
@@ -7925,6 +8024,17 @@
 		)
 		(property "Manufacturer PN" "RC0603FR-073K3L"
 			(at 184.912 237.236 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22978"
+			(at 171.45 237.49 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8072,7 +8182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c600ba6b-88da-4c54-ab63-9e78ff8c12ab")
-		(property "Reference" "#PWR094"
+		(property "Reference" "#PWR94"
 			(at 156.21 208.28 0)
 			(hide yes)
 			(show_name no)
@@ -8132,7 +8242,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR094")
+					(reference "#PWR94")
 					(unit 1)
 				)
 			)
@@ -8230,6 +8340,17 @@
 				(justify left top)
 			)
 		)
+		(property "LCSC" "C236266"
+			(at 194.31 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "cc6393b3-1e08-42b0-a5ad-25dc4e45c8f6")
 		)
@@ -8275,7 +8396,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1af9416-b1ef-4fed-9cdc-bd78033b4cba")
-		(property "Reference" "#PWR084"
+		(property "Reference" "#PWR84"
 			(at 85.09 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -8335,7 +8456,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR084")
+					(reference "#PWR84")
 					(unit 1)
 				)
 			)
@@ -8440,6 +8561,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 119.38 158.75 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "6863bfb9-622c-4742-b683-3489a8170a35")
 		)
@@ -8463,7 +8595,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "d724b7d8-3ae5-4d6c-bd26-ce70f60dc295")
 		(property "Reference" "TP23"
@@ -8498,7 +8630,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 130.81 135.382 0)
 			(hide yes)
 			(show_name no)
@@ -8622,6 +8754,17 @@
 					(size 1.27 1.27)
 				)
 				(justify top)
+			)
+		)
+		(property "LCSC" "C505102"
+			(at 179.07 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "25"
@@ -8770,7 +8913,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e46f20be-9f9c-4611-9926-168d039bba5b")
-		(property "Reference" "#PWR091"
+		(property "Reference" "#PWR91"
 			(at 119.38 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -8830,7 +8973,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR091")
+					(reference "#PWR91")
 					(unit 1)
 				)
 			)
@@ -8959,7 +9102,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e825a9eb-2041-444d-a4c9-1e6f07657ea8")
-		(property "Reference" "#PWR085"
+		(property "Reference" "#PWR85"
 			(at 152.4 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -9019,7 +9162,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR085")
+					(reference "#PWR85")
 					(unit 1)
 				)
 			)
@@ -9037,7 +9180,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f26279ed-e12e-4cf3-a09b-483e5d7fadcc")
-		(property "Reference" "#PWR093"
+		(property "Reference" "#PWR93"
 			(at 128.27 173.99 0)
 			(hide yes)
 			(show_name no)
@@ -9097,7 +9240,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR093")
+					(reference "#PWR93")
 					(unit 1)
 				)
 			)
@@ -9115,7 +9258,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2fc3fad-0f43-4bf2-bee5-9ce17a7f5189")
-		(property "Reference" "#PWR096"
+		(property "Reference" "#PWR96"
 			(at 156.21 250.19 0)
 			(hide yes)
 			(show_name no)
@@ -9175,7 +9318,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/952a5878-0af7-4fdd-953c-0bd490c89a25"
-					(reference "#PWR096")
+					(reference "#PWR96")
 					(unit 1)
 				)
 			)
@@ -9271,6 +9414,17 @@
 		)
 		(property "Manufacturer PN" "CC0603KRX7R9BB104"
 			(at 328.93 77.978 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 328.93 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

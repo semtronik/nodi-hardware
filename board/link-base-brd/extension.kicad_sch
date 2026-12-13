@@ -106,6 +106,17 @@
 					)
 				)
 			)
+			(property "LCSC" "C3975174"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "connector"
 				(at 0 0 0)
 				(show_name no)
@@ -723,7 +734,7 @@
 			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
-			(in_pos_files yes)
+			(in_pos_files no)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "TP"
 				(at 0 5.334 0)
@@ -757,7 +768,7 @@
 					)
 				)
 			)
-			(property "Datasheet" ""
+			(property "Datasheet" "~"
 				(at 0 -9.652 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2077,7 +2088,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "196bbfb1-499b-4762-94d0-3d91172342e0")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR66"
 			(at 179.07 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -2137,7 +2148,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR066")
+					(reference "#PWR66")
 					(unit 1)
 				)
 			)
@@ -2154,7 +2165,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "35730c8b-efcf-4ad0-8a55-72cc5433a37c")
-		(property "Reference" "#PWR073"
+		(property "Reference" "#PWR73"
 			(at 205.74 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -2214,7 +2225,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR073")
+					(reference "#PWR73")
 					(unit 1)
 				)
 			)
@@ -2231,7 +2242,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3ddb24a9-c841-4f15-9666-723f1a8fbc02")
-		(property "Reference" "#PWR068"
+		(property "Reference" "#PWR68"
 			(at 179.07 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -2291,7 +2302,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR068")
+					(reference "#PWR68")
 					(unit 1)
 				)
 			)
@@ -2394,6 +2405,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C3975174"
+			(at 205.74 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "6"
 			(uuid "049176f1-e86d-43a4-b349-7e6c7bbfeea8")
 		)
@@ -2474,7 +2496,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53bd20f6-d6ea-47b3-a228-123bd3d5fbbf")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR63"
 			(at 224.79 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2534,7 +2556,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR063")
+					(reference "#PWR63")
 					(unit 1)
 				)
 			)
@@ -2551,7 +2573,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "62d6b8fb-d5cf-4d2c-a4d1-9ba3a1f9a9e3")
-		(property "Reference" "#PWR062"
+		(property "Reference" "#PWR62"
 			(at 190.5 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2611,7 +2633,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR062")
+					(reference "#PWR62")
 					(unit 1)
 				)
 			)
@@ -2629,7 +2651,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "63b006f7-2327-41a2-b004-9e7264988f2f")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR65"
 			(at 240.03 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2689,7 +2711,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR065")
+					(reference "#PWR65")
 					(unit 1)
 				)
 			)
@@ -2703,7 +2725,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "670ccfc1-bfee-455a-8c40-a09513979c61")
 		(property "Reference" "TP21"
@@ -2738,7 +2760,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 218.948 160.02 0)
 			(hide yes)
 			(show_name no)
@@ -2783,7 +2805,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6b71e06e-8943-4956-820f-35b9628a4069")
-		(property "Reference" "#PWR070"
+		(property "Reference" "#PWR70"
 			(at 196.85 152.4 0)
 			(hide yes)
 			(show_name no)
@@ -2843,7 +2865,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR070")
+					(reference "#PWR70")
 					(unit 1)
 				)
 			)
@@ -2860,7 +2882,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7427ef40-fc00-427b-b56b-6659adbd7b6e")
-		(property "Reference" "#PWR061"
+		(property "Reference" "#PWR61"
 			(at 182.88 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -2920,7 +2942,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR061")
+					(reference "#PWR61")
 					(unit 1)
 				)
 			)
@@ -2934,7 +2956,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "89d63f00-32ff-4e93-bbf7-55365da19141")
 		(property "Reference" "TP18"
@@ -2969,7 +2991,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 218.948 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -3011,7 +3033,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "95e6ed8c-1862-47d7-9f2c-e53467d5a98b")
 		(property "Reference" "TP20"
@@ -3046,7 +3068,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 211.328 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -3092,7 +3114,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ab7fb5b6-fb80-414b-925a-df802e568e14")
-		(property "Reference" "#PWR069"
+		(property "Reference" "#PWR69"
 			(at 234.95 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -3152,7 +3174,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR069")
+					(reference "#PWR69")
 					(unit 1)
 				)
 			)
@@ -3166,7 +3188,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b4d4fb9a-f66e-4c98-ac88-ed994c912438")
 		(property "Reference" "TP17"
@@ -3201,7 +3223,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 211.328 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -3243,7 +3265,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "b77615c5-6238-40f8-9d56-7de31d74feb3")
 		(property "Reference" "TP22"
@@ -3278,7 +3300,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 218.948 170.18 0)
 			(hide yes)
 			(show_name no)
@@ -3323,7 +3345,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "baa34281-2781-4f50-a6d2-60bb5a324935")
-		(property "Reference" "#PWR060"
+		(property "Reference" "#PWR60"
 			(at 175.26 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3383,7 +3405,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR060")
+					(reference "#PWR60")
 					(unit 1)
 				)
 			)
@@ -3397,7 +3419,7 @@
 		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
-		(in_pos_files yes)
+		(in_pos_files no)
 		(dnp no)
 		(uuid "dfce6cd1-6803-4bc6-b042-fd79df18012c")
 		(property "Reference" "TP19"
@@ -3432,7 +3454,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 211.328 154.94 0)
 			(hide yes)
 			(show_name no)
@@ -3477,7 +3499,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ec70e8b1-5539-4d4c-965b-aeb8d72d14fa")
-		(property "Reference" "#PWR064"
+		(property "Reference" "#PWR64"
 			(at 232.41 64.77 0)
 			(hide yes)
 			(show_name no)
@@ -3537,7 +3559,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR064")
+					(reference "#PWR64")
 					(unit 1)
 				)
 			)
@@ -3555,7 +3577,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ecfd6533-b125-46ed-b675-338d5f2f1667")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR67"
 			(at 234.95 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -3615,7 +3637,7 @@
 		(instances
 			(project "link-base-brd"
 				(path "/55bdf24a-5d3a-4209-921b-870b2a404bb2"
-					(reference "#PWR067")
+					(reference "#PWR67")
 					(unit 1)
 				)
 			)

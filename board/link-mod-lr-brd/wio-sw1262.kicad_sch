@@ -330,6 +330,17 @@
 					(justify left)
 				)
 			)
+			(property "LCSC" "C14663"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "cap capacitor"
 				(at 0 0 0)
 				(show_name no)
@@ -505,6 +516,17 @@
 						(size 0.762 0.762)
 					)
 					(justify left)
+				)
+			)
+			(property "LCSC" "C15850"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
 				)
 			)
 			(property "ki_keywords" "cap capacitor"
@@ -4784,6 +4806,17 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C15850"
+			(at 153.67 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "56658bef-2dd1-4985-874c-8a3f52eae592")
 		)
@@ -4922,7 +4955,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1341cacb-14ac-45fc-ab7c-8c537da700ac")
-		(property "Reference" "#PWR07"
+		(property "Reference" "#PWR7"
 			(at 53.34 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -4982,7 +5015,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR07")
+					(reference "#PWR7")
 					(unit 1)
 				)
 			)
@@ -4999,7 +5032,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1523b868-9337-4110-916b-16a85f20baf4")
-		(property "Reference" "#FLG03"
+		(property "Reference" "#FLG3"
 			(at 68.58 52.705 0)
 			(hide yes)
 			(show_name no)
@@ -5059,7 +5092,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#FLG03")
+					(reference "#FLG3")
 					(unit 1)
 				)
 			)
@@ -5076,7 +5109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1795a7f1-047e-401a-992f-3718bdbb9127")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR14"
 			(at 133.35 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5136,7 +5169,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR014")
+					(reference "#PWR14")
 					(unit 1)
 				)
 			)
@@ -5154,7 +5187,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "18851b1f-bf2f-4993-a8e8-259289eb186c")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR18"
 			(at 160.02 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5214,7 +5247,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR018")
+					(reference "#PWR18")
 					(unit 1)
 				)
 			)
@@ -5231,7 +5264,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "18ea3eb1-a01f-4dc0-8f21-40f4e5df3327")
-		(property "Reference" "#PWR04"
+		(property "Reference" "#PWR4"
 			(at 35.56 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -5291,7 +5324,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR04")
+					(reference "#PWR4")
 					(unit 1)
 				)
 			)
@@ -5308,7 +5341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d2440e6-7198-4e67-af6a-b815187a7058")
-		(property "Reference" "#FLG01"
+		(property "Reference" "#FLG1"
 			(at 53.34 88.265 0)
 			(hide yes)
 			(show_name no)
@@ -5368,7 +5401,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#FLG01")
+					(reference "#FLG1")
 					(unit 1)
 				)
 			)
@@ -5458,7 +5491,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "24c2e8d2-afee-4ada-808e-15872bb4abcf")
-		(property "Reference" "#PWR013"
+		(property "Reference" "#PWR13"
 			(at 125.73 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5518,7 +5551,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR013")
+					(reference "#PWR13")
 					(unit 1)
 				)
 			)
@@ -5535,7 +5568,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26282fe5-bd56-49a8-bc5f-6713bf61f906")
-		(property "Reference" "#PWR06"
+		(property "Reference" "#PWR6"
 			(at 46.99 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -5595,7 +5628,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR06")
+					(reference "#PWR6")
 					(unit 1)
 				)
 			)
@@ -5612,7 +5645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2f853f24-4059-45f7-8d72-eb891693c882")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR21"
 			(at 195.58 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -5672,7 +5705,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR021")
+					(reference "#PWR21")
 					(unit 1)
 				)
 			)
@@ -6268,7 +6301,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51dd1453-6a08-4de8-bdff-f5d0d388f6e4")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR15"
 			(at 133.35 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6328,7 +6361,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR015")
+					(reference "#PWR15")
 					(unit 1)
 				)
 			)
@@ -6345,7 +6378,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "52858436-74bb-4474-9b58-a15e6930bbbe")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR5"
 			(at 36.83 167.64 0)
 			(hide yes)
 			(show_name no)
@@ -6405,7 +6438,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR05")
+					(reference "#PWR5")
 					(unit 1)
 				)
 			)
@@ -6423,7 +6456,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "66cd2443-8b7f-4860-90b4-1bd214a3df5f")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR9"
 			(at 119.38 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6483,7 +6516,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR09")
+					(reference "#PWR9")
 					(unit 1)
 				)
 			)
@@ -6589,6 +6622,17 @@
 				(justify left)
 			)
 		)
+		(property "LCSC" "C14663"
+			(at 166.37 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "06266f46-9837-4dce-bb8d-0a44f00ebf79")
 		)
@@ -6615,7 +6659,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "84d126b8-4eef-481c-8fe2-997a88b2e529")
-		(property "Reference" "#PWR08"
+		(property "Reference" "#PWR8"
 			(at 49.53 168.91 0)
 			(hide yes)
 			(show_name no)
@@ -6675,7 +6719,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR08")
+					(reference "#PWR8")
 					(unit 1)
 				)
 			)
@@ -6693,7 +6737,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "88426ecc-4806-4774-9c76-7f6e488e6846")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR12"
 			(at 128.27 81.28 0)
 			(hide yes)
 			(show_name no)
@@ -6753,7 +6797,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR012")
+					(reference "#PWR12")
 					(unit 1)
 				)
 			)
@@ -6771,7 +6815,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9886b5a9-e2d7-4a17-926b-0218dc4e4683")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR19"
 			(at 166.37 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -6831,7 +6875,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR019")
+					(reference "#PWR19")
 					(unit 1)
 				)
 			)
@@ -6848,7 +6892,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9fd48ad3-2f1b-44da-a09b-d92185056e22")
-		(property "Reference" "#FLG04"
+		(property "Reference" "#FLG4"
 			(at 100.33 52.705 0)
 			(hide yes)
 			(show_name no)
@@ -6908,7 +6952,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#FLG04")
+					(reference "#FLG4")
 					(unit 1)
 				)
 			)
@@ -7061,7 +7105,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b12f2383-524e-4dc8-a466-4aa8672421e9")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR16"
 			(at 142.24 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -7121,7 +7165,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR016")
+					(reference "#PWR16")
 					(unit 1)
 				)
 			)
@@ -7138,7 +7182,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b82e6853-9bba-4f10-98c2-34d964a285c4")
-		(property "Reference" "#PWR02"
+		(property "Reference" "#PWR2"
 			(at 39.37 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7198,7 +7242,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR02")
+					(reference "#PWR2")
 					(unit 1)
 				)
 			)
@@ -7429,7 +7473,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c8b03fb5-8bfc-4165-8d8a-d307d322dca3")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR20"
 			(at 190.5 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7489,7 +7533,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR020")
+					(reference "#PWR20")
 					(unit 1)
 				)
 			)
@@ -7507,7 +7551,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ceb1dfa8-a16f-482d-9e96-dabf5edff287")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR17"
 			(at 153.67 134.62 0)
 			(hide yes)
 			(show_name no)
@@ -7567,7 +7611,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR017")
+					(reference "#PWR17")
 					(unit 1)
 				)
 			)
@@ -7585,7 +7629,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d1f7bcb8-bc7b-4e48-8e63-537c6945dedf")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR23"
 			(at 270.51 99.06 0)
 			(hide yes)
 			(show_name no)
@@ -7645,7 +7689,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR023")
+					(reference "#PWR23")
 					(unit 1)
 				)
 			)
@@ -7662,7 +7706,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d995667f-f530-43c8-8358-765069192512")
-		(property "Reference" "#PWR01"
+		(property "Reference" "#PWR1"
 			(at 31.75 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7722,7 +7766,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR01")
+					(reference "#PWR1")
 					(unit 1)
 				)
 			)
@@ -7858,7 +7902,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "de6d77ec-df52-45d8-817b-09b41588d1cb")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR10"
 			(at 118.11 59.69 0)
 			(hide yes)
 			(show_name no)
@@ -7918,7 +7962,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR010")
+					(reference "#PWR10")
 					(unit 1)
 				)
 			)
@@ -7936,7 +7980,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e30efed7-b9d6-4efc-963a-cc3778034ae1")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR11"
 			(at 128.27 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -7996,7 +8040,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR011")
+					(reference "#PWR11")
 					(unit 1)
 				)
 			)
@@ -8125,7 +8169,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f17539e9-c4d7-4a2f-8e0f-8f2d5d15038c")
-		(property "Reference" "#FLG02"
+		(property "Reference" "#FLG2"
 			(at 57.15 52.705 0)
 			(hide yes)
 			(show_name no)
@@ -8185,7 +8229,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#FLG02")
+					(reference "#FLG2")
 					(unit 1)
 				)
 			)
@@ -8202,7 +8246,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f19286f4-8b31-4d8d-a552-44bb2f07cdb6")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR22"
 			(at 203.2 85.09 0)
 			(hide yes)
 			(show_name no)
@@ -8262,7 +8306,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR022")
+					(reference "#PWR22")
 					(unit 1)
 				)
 			)
@@ -8279,7 +8323,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fa39fc08-da89-41a6-a733-95f2659ba8ea")
-		(property "Reference" "#PWR03"
+		(property "Reference" "#PWR3"
 			(at 35.56 68.58 0)
 			(hide yes)
 			(show_name no)
@@ -8339,7 +8383,7 @@
 		(instances
 			(project "link-mod-lr-brd"
 				(path "/d26dc627-cbeb-46bc-81fb-71fc9d82775b"
-					(reference "#PWR03")
+					(reference "#PWR3")
 					(unit 1)
 				)
 			)
