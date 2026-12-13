@@ -44,7 +44,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(property "Footprint" "SEM_Capacitor_SMD:C_0805_2012Metric"
 				(at 0.254 -20.828 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -216,7 +216,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+			(property "Footprint" "SEM_Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 				(at 0 -41.148 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -940,7 +940,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+			(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-143"
 				(at 0.254 -21.59 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1338,7 +1338,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+			(property "Footprint" "SEM_Fuse:Fuse_1206_3216Metric"
 				(at -12.446 -24.13 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1525,7 +1525,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 				(at 4.826 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1689,7 +1689,7 @@
 					)
 				)
 			)
-			(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 				(at 0.254 -12.192 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2621,7 +2621,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "SEM_Capacitor_SMD:C_0805_2012Metric"
 			(at 265.684 135.128 0)
 			(hide yes)
 			(show_name no)
@@ -2734,7 +2734,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 265.684 112.522 0)
 			(hide yes)
 			(show_name no)
@@ -2888,7 +2888,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-143"
+		(property "Footprint" "SEM_Package_TO_SOT_SMD:SOT-143"
 			(at 192.024 158.75 0)
 			(hide yes)
 			(show_name no)
@@ -2996,7 +2996,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Fuse:Fuse_1206_3216Metric"
+		(property "Footprint" "SEM_Fuse:Fuse_1206_3216Metric"
 			(at 203.2 116.586 0)
 			(hide yes)
 			(show_name no)
@@ -3255,7 +3255,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+		(property "Footprint" "SEM_Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 			(at 153.67 160.528 0)
 			(hide yes)
 			(show_name no)
@@ -3634,7 +3634,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 257.556 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -3824,7 +3824,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 248.666 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -4093,7 +4093,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 275.844 131.572 0)
 			(hide yes)
 			(show_name no)

@@ -39,7 +39,7 @@
 					)
 				)
 			)
-			(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 				(at 0 -8.128 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -143,7 +143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 			(at 139.7 192.278 0)
 			(hide yes)
 			(show_name no)
@@ -217,7 +217,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 			(at 139.7 180.848 0)
 			(hide yes)
 			(show_name no)
@@ -291,7 +291,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 			(at 151.13 192.278 0)
 			(hide yes)
 			(show_name no)
@@ -365,7 +365,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 			(at 151.13 180.848 0)
 			(hide yes)
 			(show_name no)

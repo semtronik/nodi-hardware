@@ -39,7 +39,7 @@
 					)
 				)
 			)
-			(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+			(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 				(at 0 -8.128 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -131,7 +131,7 @@
 					)
 				)
 			)
-			(property "Footprint" "MountingHole:WA-SMSI_9774070151"
+			(property "Footprint" "SEM_MountingHole:WA-SMSI_9774070151"
 				(at 0.254 -18.288 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -303,7 +303,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:WA-SMSI_9774070151"
+		(property "Footprint" "SEM_MountingHole:WA-SMSI_9774070151"
 			(at 235.204 279.908 0)
 			(hide yes)
 			(show_name no)
@@ -402,7 +402,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 			(at 281.94 269.748 0)
 			(hide yes)
 			(show_name no)
@@ -475,7 +475,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:WA-SMSI_9774070151"
+		(property "Footprint" "SEM_MountingHole:WA-SMSI_9774070151"
 			(at 235.204 292.608 0)
 			(hide yes)
 			(show_name no)
@@ -574,7 +574,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 			(at 266.7 269.748 0)
 			(hide yes)
 			(show_name no)
@@ -647,7 +647,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:WA-SMSI_9774070151"
+		(property "Footprint" "SEM_MountingHole:WA-SMSI_9774070151"
 			(at 254.254 279.908 0)
 			(hide yes)
 			(show_name no)
@@ -746,7 +746,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 			(at 266.7 277.368 0)
 			(hide yes)
 			(show_name no)
@@ -820,7 +820,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:MountingHole_2.7mm_M2.5"
+		(property "Footprint" "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 			(at 281.94 277.368 0)
 			(hide yes)
 			(show_name no)
@@ -893,7 +893,7 @@
 				)
 			)
 		)
-		(property "Footprint" "MountingHole:WA-SMSI_9774070151"
+		(property "Footprint" "SEM_MountingHole:WA-SMSI_9774070151"
 			(at 254.254 292.608 0)
 			(hide yes)
 			(show_name no)

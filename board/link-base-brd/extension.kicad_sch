@@ -40,7 +40,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_2x10_P2.00mm_Vertical_SMD"
+			(property "Footprint" "SEM_Connector_PinSocket_2.00mm:PinSocket_2x10_P2.00mm_Vertical_SMD"
 				(at -0.254 -27.432 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -746,7 +746,7 @@
 					)
 				)
 			)
-			(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 				(at 0.254 -12.192 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2328,7 +2328,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.00mm:PinSocket_2x10_P2.00mm_Vertical_SMD"
+		(property "Footprint" "SEM_Connector_PinSocket_2.00mm:PinSocket_2x10_P2.00mm_Vertical_SMD"
 			(at 205.486 101.092 0)
 			(hide yes)
 			(show_name no)
@@ -2727,7 +2727,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 216.408 160.274 0)
 			(hide yes)
 			(show_name no)
@@ -2958,7 +2958,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 216.408 150.114 0)
 			(hide yes)
 			(show_name no)
@@ -3035,7 +3035,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 208.788 165.354 0)
 			(hide yes)
 			(show_name no)
@@ -3190,7 +3190,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 208.788 145.034 0)
 			(hide yes)
 			(show_name no)
@@ -3267,7 +3267,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 216.408 170.434 0)
 			(hide yes)
 			(show_name no)
@@ -3421,7 +3421,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 208.788 155.194 0)
 			(hide yes)
 			(show_name no)

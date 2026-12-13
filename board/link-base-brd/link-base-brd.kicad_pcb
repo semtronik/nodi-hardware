@@ -152,7 +152,7 @@
 			(outputdirectory "outputs/idk-core-s3charger-brd_1.0.0_GER/")
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "0677429f-70ef-4e90-82a2-9665f50dcd6e")
 		(at 190.1 62.55 90)
@@ -367,7 +367,7 @@
 			(uuid "ec86201f-fb60-407d-a2f9-793ea2b85989")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -379,7 +379,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "07bde585-f809-4bfc-865a-8730ebb55a4e")
 		(at 136.9 84.05 -90)
@@ -594,7 +594,7 @@
 			(uuid "5c2e522a-e50a-4870-a03c-39c95c06a6c0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -606,7 +606,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "0f088ce0-81c6-4aa3-892e-0c4f4ec30ebf")
 		(at 183.5 65.45 -90)
@@ -821,7 +821,7 @@
 			(uuid "747af38c-c9fe-48af-9c12-65dd88c73551")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -833,7 +833,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "0f8579d1-6fe2-4b1f-970c-84dc145b480d")
 		(at 155.5 84.85)
@@ -946,7 +946,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "10b97e7b-2573-4700-adce-576cf601778c")
 		(at 191.2 77.05)
@@ -1059,7 +1059,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "120cef92-ff1e-4b4d-9ab6-d6b962f16fc1")
 		(at 193.1 72.55 180)
@@ -1274,7 +1274,7 @@
 			(uuid "4f751312-a43f-4e15-b067-03447148911a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1286,7 +1286,7 @@
 			)
 		)
 	)
-	(footprint "Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
+	(footprint "SEM_Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "12de6780-80b4-4e31-9a92-cd411f50c0c7")
@@ -1670,7 +1670,7 @@
 			(uuid "df7c27e0-9981-45d0-bf98-3535c92037a7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_USB.3dshapes/USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1682,7 +1682,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "15b1768f-1559-47e5-8e61-450327e002bc")
 		(at 201.9 58.05 90)
@@ -1897,7 +1897,7 @@
 			(uuid "95ab506d-b713-44d5-852f-616cb2e6fda0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1909,7 +1909,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "15e98411-abdc-4787-aa25-648041e54e3d")
 		(at 137.2 69.45)
@@ -2022,7 +2022,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "19861818-1870-4706-acce-3db3a963cba5")
 		(at 146.2 91.35 -90)
@@ -2249,7 +2249,7 @@
 			(uuid "87937680-390d-4dce-b3f4-f6b7210b86ef")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2261,7 +2261,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "1a1e4c10-7574-4176-a083-432011b44bf7")
 		(at 193.7 62.55 -90)
@@ -2489,7 +2489,7 @@
 			(uuid "c3f71b37-39d5-4826-8632-f45ac8c1c4b7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2501,7 +2501,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "1b8b2751-d239-41a2-989e-a7e7cdd68cf7")
 		(at 188.6 77.05)
@@ -2614,7 +2614,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "1cb15f30-c3f1-488a-9eb7-f886a6ed0618")
 		(at 140.4 69.45)
@@ -2727,7 +2727,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "1da3f000-74de-4237-940b-489c1647a801")
 		(at 182 75.45)
@@ -2840,7 +2840,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "1f465729-86fc-4ce3-929a-1899f2884f30")
 		(at 209.5 59.25 180)
@@ -3055,7 +3055,7 @@
 			(uuid "4c155631-4101-440e-b329-ed8df67c3d1a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3067,7 +3067,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "206d7bee-96d3-4caa-a7eb-b1e184a326e2")
 		(at 171.3 88.45 180)
@@ -3282,7 +3282,7 @@
 			(uuid "01e7e6ea-ada4-49c5-8556-6e48d95f5019")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3294,7 +3294,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "244ffc27-2024-43c2-933a-ac531cbc6a6d")
 		(at 179.4 72.85)
@@ -3407,7 +3407,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "26f22748-19c5-41db-bd3e-160724e6965e")
 		(at 163.4 90.25 90)
@@ -3622,7 +3622,7 @@
 			(uuid "54e57eec-0449-40fb-a22d-6049d44c9b17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3634,7 +3634,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "3304992f-1356-4791-bc27-1d30bd0db8e0")
 		(at 133.3 72.05)
@@ -3849,7 +3849,7 @@
 			(uuid "ec2c0c7f-c894-4947-b072-8f11c5c863e2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3861,7 +3861,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "356f5ea0-6640-4de9-8c17-97f6c3d7cd8a")
 		(at 178.3 84.35 -90)
@@ -4089,7 +4089,7 @@
 			(uuid "697463a1-e313-466e-885f-3e7ab85e5e0e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4101,7 +4101,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:WA-SMSI_9774070151"
+	(footprint "SEM_MountingHole:WA-SMSI_9774070151"
 		(layer "F.Cu")
 		(uuid "38646f7d-be57-4874-a222-ce331d26900a")
 		(at 154 98.95)
@@ -4346,7 +4346,7 @@
 			(uuid "f93c4430-2830-4977-b0d0-6d2789e2722f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Mechanical/9774070151R.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Mechanical.3dshapes/9774070151R.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4358,7 +4358,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-143"
+	(footprint "SEM_Package_TO_SOT_SMD:SOT-143"
 		(layer "F.Cu")
 		(uuid "38f52845-607c-4374-bbb0-34ff07b04a41")
 		(at 139.1 78.65 90)
@@ -4617,7 +4617,7 @@
 			(uuid "c5e050e0-f341-48b1-95fe-f2ef384681bf")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-143.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-143.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4629,7 +4629,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "393adcd2-4878-4e4d-a6fe-0e61c21e79e5")
 		(at 193.2 66.05)
@@ -4844,7 +4844,7 @@
 			(uuid "c165b327-fd9a-4f9f-8c88-389ec85ca509")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4856,7 +4856,7 @@
 			)
 		)
 	)
-	(footprint "Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm"
+	(footprint "SEM_Crystal:Crystal_SMD_2012-2Pin_2.0x1.2mm"
 		(layer "F.Cu")
 		(uuid "39a11a1f-539e-4267-8416-da87fe85897c")
 		(at 193.4 86.35 -90)
@@ -5125,7 +5125,7 @@
 			(uuid "bf04055e-0ec2-4549-afa2-b89a028baca7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Crystal.3dshapes/Crystal_SMD_MicroCrystal_CC8V-T1A-2Pin_2.0x1.2mm.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Crystal.3dshapes/Crystal_SMD_MicroCrystal_CC8V-T1A-2Pin_2.0x1.2mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5137,7 +5137,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_2.7mm_M2.5"
+	(footprint "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "3a28cb75-6457-4023-9f1f-2a67b88b4cd7")
@@ -5259,7 +5259,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "3bf99fa9-ef6f-43a0-94b5-52e550f9d267")
 		(at 179.4 75.45)
@@ -5372,7 +5372,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "3c2e6564-6b44-4123-959e-a3393adb560a")
 		(at 203.9 96.55)
@@ -5485,7 +5485,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Diode_SMD:D_SOD-123"
+	(footprint "SEM_Diode_SMD:D_SOD-123"
 		(layer "F.Cu")
 		(uuid "3c59f433-37f4-4541-8b57-ba01a6b8d566")
 		(at 159.1 86.85 180)
@@ -5801,7 +5801,7 @@
 			(uuid "8661edce-c21d-48a6-ae5e-4ef84a94a683")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5813,7 +5813,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_2.7mm_M2.5"
+	(footprint "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "404e909a-2b2a-4406-92fe-516503d94781")
@@ -5935,7 +5935,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "40df1228-c129-48de-ad5e-fa2749105ce1")
 		(at 199.8 81.55)
@@ -6150,7 +6150,7 @@
 			(uuid "88a1b1a0-db0a-43e3-b8d0-d091cf80ac65")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6162,7 +6162,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:WA-SMSI_9774070151"
+	(footprint "SEM_MountingHole:WA-SMSI_9774070151"
 		(layer "F.Cu")
 		(uuid "426b7069-976c-46d4-ba58-89c52d1f3a94")
 		(at 154 41.95)
@@ -6407,7 +6407,7 @@
 			(uuid "53f0385e-7f4b-45c5-b9a9-5447405b7f0f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Mechanical/9774070151R.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Mechanical.3dshapes/9774070151R.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6419,7 +6419,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "4301c5db-71a0-4d7b-9fff-162efaee8b8d")
 		(at 172.5 66.75 -90)
@@ -6634,7 +6634,7 @@
 			(uuid "6088ecc7-e587-49f2-a618-8f07b3a0f1d2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6646,7 +6646,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "48467693-e357-4c6d-a2e5-7d6d364c52cc")
 		(at 150.1 89.15 180)
@@ -6861,7 +6861,7 @@
 			(uuid "2078b5f9-2208-4260-acc7-490d54a82bf2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6873,7 +6873,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "4c9859ea-4706-4013-91b9-4417d092a0b4")
 		(at 206.4 99.05)
@@ -6986,7 +6986,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+	(footprint "SEM_Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "4d37af5d-df07-41ef-bd47-210d6b1a751a")
 		(at 178.510919 63.95)
@@ -7309,7 +7309,7 @@
 			(uuid "f8ec6a86-3670-4f81-abc0-7db419633528")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7321,7 +7321,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "4d5e9e1d-dc44-4049-af29-e4cfe779b67d")
 		(at 157.4 89.85 -90)
@@ -7549,7 +7549,7 @@
 			(uuid "415d3a3c-c56f-431b-a43f-4d56236eed0d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7561,7 +7561,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "50305965-9138-4311-ab96-c1ef2f02474b")
 		(at 206.4 96.55)
@@ -7674,7 +7674,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "50981ab5-5793-4807-b505-ddaaa62f7eb3")
 		(at 141.4 84.55 180)
@@ -7901,7 +7901,7 @@
 			(uuid "2e50aab5-4b51-4c21-9a54-23397080a96f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7913,7 +7913,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "532306d8-9623-4659-aa53-248bbc943d0c")
 		(at 183.5 62.15 90)
@@ -8141,7 +8141,7 @@
 			(uuid "d6e3f5f7-ffbd-4777-9c24-8b69f9c26196")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8153,7 +8153,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "533ec865-ddfb-40d9-a54f-f6b36c06a47e")
 		(at 174.6 88.45 180)
@@ -8368,7 +8368,7 @@
 			(uuid "3945ffda-e417-4d54-950c-3319471fdcb0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8380,7 +8380,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
+	(footprint "SEM_TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "F.Cu")
 		(uuid "53ffde68-6a20-4d20-93b7-fd45e3a53051")
 		(at 187.7 80.85 -90)
@@ -8490,7 +8490,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Diode_SMD:D_SOD-123"
+	(footprint "SEM_Diode_SMD:D_SOD-123"
 		(layer "F.Cu")
 		(uuid "579303c8-1a14-471d-9768-ddb6449f32e4")
 		(at 181 85.75 90)
@@ -8806,7 +8806,7 @@
 			(uuid "43393a9a-8a9f-4723-9302-2e8c48248cdd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8818,7 +8818,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "57b769f1-3363-43af-8ed4-b1ae875f6ffe")
 		(at 213.2 58.35)
@@ -9046,7 +9046,7 @@
 			(uuid "36141852-da73-4f91-a9fd-179b0f7a800b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9058,7 +9058,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "58855ef9-22f9-4297-89de-3f116c7684fa")
 		(at 192.2 88.95)
@@ -9286,7 +9286,7 @@
 			(uuid "079a1bc7-4814-41b6-a061-c9231b21c76d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9298,7 +9298,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "5f42875d-0a6c-474f-b725-c77a0c92cc3e")
 		(at 210.3 56.65 90)
@@ -9526,7 +9526,7 @@
 			(uuid "32408caf-2af0-44f7-8b32-89bbc991950d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9538,7 +9538,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "657c8d9f-2dc0-4b4f-9830-c6fe3addbf44")
 		(at 160.7 96.15 180)
@@ -9766,7 +9766,7 @@
 			(uuid "8874c701-df9d-49ee-9a70-029545a21e3a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9778,7 +9778,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "67c02c68-1437-46ad-89c6-f70e03e3a859")
 		(at 208.9 99.05)
@@ -9891,7 +9891,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "6902c5c4-03ff-46de-b84e-03a1ae83793b")
 		(at 171.4 74.65 -90)
@@ -10119,7 +10119,7 @@
 			(uuid "b4678428-b2ed-467c-8897-4e2daf7222fd")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10131,7 +10131,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "697d3dd4-0ed7-43ee-b427-5bcdfb7177b3")
 		(at 197.6 51.55)
@@ -10244,7 +10244,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Diode_SMD:D_SOD-123"
+	(footprint "SEM_Diode_SMD:D_SOD-123"
 		(layer "F.Cu")
 		(uuid "6aa7ea97-85a2-42ec-868b-8b7c62f5db05")
 		(at 164.4 86.85)
@@ -10560,7 +10560,7 @@
 			(uuid "72810bcb-e327-4d40-b31a-a2c3a213b0c4")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10572,7 +10572,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "6abe6aeb-c462-4980-a9c2-c86d3c74ff94")
 		(at 203.6 81.55)
@@ -10787,7 +10787,7 @@
 			(uuid "cb9847a7-a1b2-4c87-838b-9fccddd89800")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10799,7 +10799,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "6c52cc08-55cf-4068-8bdb-955f0d74e360")
 		(at 192.1 62.55 90)
@@ -11014,7 +11014,7 @@
 			(uuid "eda73911-3bf7-48f7-9daf-a6e6f4dfb79b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11026,7 +11026,7 @@
 			)
 		)
 	)
-	(footprint "Diode_SMD:D_SOD-123"
+	(footprint "SEM_Diode_SMD:D_SOD-123"
 		(layer "F.Cu")
 		(uuid "70df892d-4a74-4f69-8470-2fbe0cc3caa7")
 		(at 179 89.75 180)
@@ -11342,7 +11342,7 @@
 			(uuid "550bbf04-3e80-4f6e-a781-fae2aaf32743")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-123.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Diode_SMD.3dshapes/D_SOD-123.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11354,7 +11354,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinSocket_2.00mm:PinSocket_2x10_P2.00mm_Vertical_SMD"
+	(footprint "SEM_Connector_PinSocket_2.00mm:PinSocket_2x10_P2.00mm_Vertical_SMD"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "7324165e-b943-451d-aaaf-0321f7150e31")
@@ -11731,7 +11731,7 @@
 			(uuid "8f851faf-5140-4014-a599-bca37b73b1f1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinSocket_2.00mm.3dshapes/621320242921.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_PinSocket_2.00mm.3dshapes/621320242921.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11743,7 +11743,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "74f0b646-3664-4db6-b014-55f8cf906af6")
 		(at 213.4 56.05)
@@ -11970,7 +11970,7 @@
 			(uuid "0341ae75-d7d6-46ce-929d-567e9345c42a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11982,7 +11982,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "SEM_Fuse:Fuse_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "76752b77-111e-4920-ae14-99175c6a21c2")
 		(at 138.3 89.05 180)
@@ -12198,7 +12198,7 @@
 			(uuid "f6b91c48-19c5-4b22-8308-5213430ab463")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Fuse.3dshapes/Fuse_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12210,7 +12210,7 @@
 			)
 		)
 	)
-	(footprint "Espressif:ESP32-S3-WROOM-1"
+	(footprint "SEM_Espressif:ESP32-S3-WROOM-1"
 		(layer "F.Cu")
 		(uuid "7905c7e9-1654-4bb9-9161-6926be66a994")
 		(at 205.9 70.45 -90)
@@ -13023,7 +13023,7 @@
 			)
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/espressif.3dshapes/ESP32-S3-WROOM-1.STEP"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/espressif.3dshapes/ESP32-S3-WROOM-1.STEP"
 			(offset
 				(xyz -9 -9.75 0)
 			)
@@ -13035,7 +13035,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "7c34e748-b874-4319-b342-1d6bc3ea753e")
 		(at 150.1 90.85 180)
@@ -13250,7 +13250,7 @@
 			(uuid "f19f6935-cf3f-40c5-aa56-b8464d38d108")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13262,7 +13262,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "7e2d6af8-5ce1-483f-bdb6-0a138b7cc56b")
 		(at 150.1 87.45 180)
@@ -13477,7 +13477,7 @@
 			(uuid "2b2abec6-69a2-4ad5-b1e6-9e489c1bd0a1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13489,7 +13489,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "7f48961b-8534-479f-8f93-30fc8452e6f2")
 		(at 141.2 71.65)
@@ -13704,7 +13704,7 @@
 			(uuid "c1c4c2ab-c64a-446d-a44e-d6baca464ad3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13716,7 +13716,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "819148d6-de6b-47d5-923a-b9de37f482c2")
 		(at 167.4 89.85)
@@ -13829,7 +13829,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "862de8be-eba7-4e2e-88bd-0ccd3d710b2b")
 		(at 193.1 70.25 180)
@@ -14044,7 +14044,7 @@
 			(uuid "54453d39-15c0-4888-922c-37d3bc154c67")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14056,7 +14056,7 @@
 			)
 		)
 	)
-	(footprint "Package_SON:Texas_VSON-HR-8_1.5x2mm_P0.5mm"
+	(footprint "SEM_Package_SON:Texas_VSON-HR-8_1.5x2mm_P0.5mm"
 		(layer "F.Cu")
 		(uuid "86fe3766-a962-45ca-8890-80c91ea0c9a9")
 		(at 172.3 86.05 90)
@@ -14361,7 +14361,7 @@
 			(uuid "594db9b9-2375-4054-9321-1774bd081aa8")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_SON.3dshapes/Texas_VSON-HR-8_1.5x2mm_P0.5mm.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_SON.3dshapes/Texas_VSON-HR-8_1.5x2mm_P0.5mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14373,7 +14373,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_2.7mm_M2.5"
+	(footprint "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "89a5b438-29e3-4bc9-b84a-7a69fefa3c5c")
@@ -14495,7 +14495,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "8cf6ed0f-1a6f-40d5-8f2e-6bb36259ccbf")
 		(at 161.5 94.05)
@@ -14608,7 +14608,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Inductor_SMD:L_Murata_DFE201610P"
+	(footprint "SEM_Inductor_SMD:L_Murata_DFE201610P"
 		(layer "F.Cu")
 		(uuid "9012b00d-7615-4fc4-b479-c5016ed0e858")
 		(at 173.3 83.05)
@@ -14823,18 +14823,7 @@
 			(uuid "d23977fa-9831-4b04-aa5e-6fba1e4f6d43")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Murata_DFE201610P.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
-		(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/DFE201612E-R47M_P2.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Inductor_SMD.3dshapes/DFE201612E-R47M_P2.step"
 			(offset
 				(xyz 0 -0.6 0)
 			)
@@ -14846,7 +14835,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "91fe3aa8-63df-4a37-9a04-8cbda0d96341")
 		(at 151 93.05 90)
@@ -14959,7 +14948,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "927b364a-8e4e-4b95-955e-7da8b3826a82")
 		(at 174.6 90.25 180)
@@ -15187,7 +15176,7 @@
 			(uuid "5bdc3639-acc8-4213-9e23-669b21129e17")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15199,7 +15188,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "94b29ee8-ff2d-4092-b93c-af991c130c60")
 		(at 146.2 83.05 90)
@@ -15426,7 +15415,7 @@
 			(uuid "969e93fd-dc2d-4000-88ad-953fc316c5ec")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15438,7 +15427,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "98eee0ef-14c8-4575-bcb2-3188dea0a159")
 		(at 188.6 62.55 -90)
@@ -15666,7 +15655,7 @@
 			(uuid "015b2deb-e067-42b4-aa3b-88e4033f5645")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15678,7 +15667,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:WA-SMSI_9774070151"
+	(footprint "SEM_MountingHole:WA-SMSI_9774070151"
 		(layer "F.Cu")
 		(uuid "9d432695-0db9-4839-b2bf-61fb2f205031")
 		(at 196 98.95)
@@ -15923,7 +15912,7 @@
 			(uuid "6ce6961a-0972-4720-9638-c7998ef5be74")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Mechanical/9774070151R.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Mechanical.3dshapes/9774070151R.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15935,7 +15924,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23"
+	(footprint "SEM_Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "a08fb6b7-9910-4c4b-93cd-c61c58dbbf3e")
 		(at 154.7 89.95 -90)
@@ -16182,7 +16171,7 @@
 			(uuid "c489b418-e80a-467d-870b-f5a0e6312ad3")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16194,7 +16183,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "a207e065-1c0d-4a77-94f8-092db71ce89e")
 		(at 202.6 51.55)
@@ -16307,7 +16296,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a3af79d7-bcca-4af8-89f1-1b7c5e906f8a")
 		(at 145.7 75.05 -90)
@@ -16535,7 +16524,7 @@
 			(uuid "32452b23-bb2c-402e-9488-2345ef8ca516")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16547,7 +16536,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "a3dc9b4e-3582-4f9c-8a95-6c9100c1eb73")
 		(at 141.4 81.95 180)
@@ -16774,7 +16763,7 @@
 			(uuid "c6efb340-b715-402d-b452-839f76e64a8e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -16786,7 +16775,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23"
+	(footprint "SEM_Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "a4a1767b-205c-4f27-9b52-2412975d53d4")
 		(at 160.4375 90.25 180)
@@ -17033,7 +17022,7 @@
 			(uuid "43b94375-f9d0-4f15-a939-36986911fd3a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17045,7 +17034,7 @@
 			)
 		)
 	)
-	(footprint "Package_TO_SOT_SMD:SOT-23"
+	(footprint "SEM_Package_TO_SOT_SMD:SOT-23"
 		(layer "F.Cu")
 		(uuid "a5917012-6e19-44e5-9dc6-886f7ee59ddc")
 		(at 141.1 93.25 180)
@@ -17292,7 +17281,7 @@
 			(uuid "4de17fe9-48fd-4992-ba36-d5a2272424aa")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_TO_SOT_SMD.3dshapes/SOT-23.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17304,7 +17293,7 @@
 			)
 		)
 	)
-	(footprint "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+	(footprint "SEM_Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 		(layer "F.Cu")
 		(uuid "a836a9a8-383e-414f-8ae8-9c10904c9bc8")
 		(at 188 85.05 180)
@@ -17602,7 +17591,7 @@
 			(uuid "7b367713-7af3-4736-96ae-b4c5a31223c7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_SO.3dshapes/SOIC-8_3.9x4.9mm_P1.27mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17614,7 +17603,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "a98820d5-4580-46e6-afcb-a8732de151d4")
 		(at 181.9 72.85)
@@ -17727,7 +17716,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "abd0d8fe-76a2-4bea-837f-e9f209f19041")
 		(at 179.4 70.325)
@@ -17840,7 +17829,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ac317459-7234-4307-94e1-cba451a6053c")
 		(at 186.3 88.85)
@@ -18068,7 +18057,7 @@
 			(uuid "0a82a0ad-2bd7-467c-8dae-26c5dbddde3c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18080,7 +18069,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "b15d057e-566c-4f19-bfd0-6ff3090ea588")
 		(at 138.6 84.05 -90)
@@ -18295,7 +18284,7 @@
 			(uuid "0b728d7b-a066-4301-8317-f121798caf3f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18307,7 +18296,7 @@
 			)
 		)
 	)
-	(footprint "Connector_Molex:54132-4062_1"
+	(footprint "SEM_Connector_Molex:54132-4062_1"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "b2542dc2-b199-41c5-b59f-7e4d2921a4bc")
@@ -18840,7 +18829,7 @@
 			(uuid "5a07cad9-6113-477b-86d6-10cbcfc3ca4e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex/54132-4062.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_Molex.3dshapes/54132-4062.stp"
 			(offset
 				(xyz 0 2.5 0.05)
 			)
@@ -18852,7 +18841,7 @@
 			)
 		)
 	)
-	(footprint "Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias"
+	(footprint "SEM_Package_DFN_QFN:VQFN-16-1EP_3x3mm_P0.5mm_EP1.6x1.6mm_ThermalVias"
 		(layer "F.Cu")
 		(uuid "b3a9f59c-6347-49dc-a1fe-0bf225ffb04c")
 		(at 146.2 87.25 90)
@@ -19397,7 +19386,7 @@
 			(uuid "cf961090-74b2-4962-8dae-db30f6ba2879")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/BQ24074RGTR.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_DFN_QFN.3dshapes/BQ24074RGTR.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19409,7 +19398,7 @@
 			)
 		)
 	)
-	(footprint "Connector_Molex:522710679"
+	(footprint "SEM_Connector_Molex:522710679"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "b46a61c2-c592-498b-837a-cd75f059be91")
@@ -19725,7 +19714,7 @@
 			(uuid "fac01b8a-5dfd-4a55-8176-557c07a96b45")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_Molex/52271-0679.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_Molex.3dshapes/52271-0679.stp"
 			(offset
 				(xyz 0 1 3)
 			)
@@ -19737,7 +19726,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "bb0a0326-bf21-4c73-b4ad-37db7d4f7fce")
 		(at 206 58.05 90)
@@ -19952,7 +19941,7 @@
 			(uuid "c95e704b-d848-459d-9ca8-5939820bb711")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19964,7 +19953,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "bc84f200-322f-453e-a19a-3ef3a0e8f416")
 		(at 147 94.25)
@@ -20179,7 +20168,7 @@
 			(uuid "720cdae4-26d7-454a-b25a-7bd7236682f0")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20191,7 +20180,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "bfbc0c21-1b50-4376-8b36-467b91fb17e1")
 		(at 173.7 74.85 -90)
@@ -20418,7 +20407,7 @@
 			(uuid "2b725623-bd5e-4a4f-9b9c-e5cdc71b5b22")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20430,7 +20419,7 @@
 			)
 		)
 	)
-	(footprint "Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
+	(footprint "SEM_Package_DFN_QFN:TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm"
 		(layer "F.Cu")
 		(uuid "c0023d1a-b190-4019-9d70-3d908b2b76ff")
 		(at 161.5 98.85 -90)
@@ -20764,7 +20753,7 @@
 			(uuid "b4336fec-8770-416d-8cbd-de371bfc8082")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Package_DFN_QFN.3dshapes/TDFN-8-1EP_2x2mm_P0.5mm_EP0.8x1.2mm.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20776,7 +20765,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c1f81e6d-9fa4-426f-98e8-c817cfce5dc8")
 		(at 144.2 82.45 -90)
@@ -20991,7 +20980,7 @@
 			(uuid "374acf91-cb1d-4f7d-92ba-ff0cfb8c5c6b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21003,7 +20992,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "c38e259d-b2d3-4915-b1bb-fa13c6e14cd9")
 		(at 205.1 51.55)
@@ -21116,7 +21105,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "c5cc39d7-194c-4eae-821e-2c8660194a0a")
 		(at 178.2 60.15 180)
@@ -21331,7 +21320,7 @@
 			(uuid "96c37434-b178-48f2-be02-8df51e9d2a6d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21343,7 +21332,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
+	(footprint "SEM_Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "c6f68b3e-b88d-4088-9e5f-456d7447c82f")
 		(at 208.425 83.825)
@@ -21594,7 +21583,7 @@
 			(uuid "db26bc87-cce6-4754-b0a0-6209303ee7eb")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x03_P2.54mm_Vertical.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_PinHeader_2.54mm.3dshapes/PinHeader_2x03_P2.54mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21606,7 +21595,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "cb09d805-f7de-4f55-99af-37c6ee076fe2")
 		(at 208.9 96.55)
@@ -21719,7 +21708,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "d0aa3207-d1a2-4588-b31a-616cfb41d473")
 		(at 169.7 84.55 -90)
@@ -21946,7 +21935,7 @@
 			(uuid "443f0258-1e62-4a1c-b59e-5120f43764e1")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21958,7 +21947,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:WA-SMSI_9774070151"
+	(footprint "SEM_MountingHole:WA-SMSI_9774070151"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "d23959a2-6b7d-4e38-96c9-3893aafbcc34")
@@ -22204,7 +22193,7 @@
 			(uuid "3f7dd53e-6b5e-428f-94e3-532888cb131a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Mechanical/9774070151R.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Mechanical.3dshapes/9774070151R.stp"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22216,7 +22205,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_2.7mm_M2.5"
+	(footprint "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "d3dc423b-c1c0-44a7-b249-d79cae82766c")
@@ -22338,7 +22327,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "d4076c10-a37a-49ea-bc7c-8d2f0b3dad13")
 		(at 143.9 75.05 -90)
@@ -22553,7 +22542,7 @@
 			(uuid "1fe87a83-5c57-43e9-b7eb-77ee14d56d0a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22565,7 +22554,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "d62d07dc-9453-4a1b-8786-7a4a3052b3bb")
 		(at 154.7 86.95)
@@ -22780,7 +22769,7 @@
 			(uuid "38bfdffc-1ffa-402c-9c3a-3420bd6ebece")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22792,7 +22781,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "d918cfec-d6d1-4d61-84f3-11aee1b74259")
 		(at 204.2 58.05 90)
@@ -23007,7 +22996,7 @@
 			(uuid "d1122f36-67ee-402b-b1fb-b2b39c8b4f46")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23019,7 +23008,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "db263c3d-83f6-4a5a-a1ae-48cb461e4c21")
 		(at 182 70.35)
@@ -23132,7 +23121,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_Pad_D1.0mm"
+	(footprint "SEM_TestPoint:TestPoint_Pad_D1.0mm"
 		(layer "F.Cu")
 		(uuid "dc1f2e4e-aec6-436a-be37-cb2286e60a38")
 		(at 190.3 80.85 -90)
@@ -23242,7 +23231,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "dd30924f-47bd-4a32-91fc-10de75441757")
 		(at 203.9 99.05)
@@ -23355,7 +23344,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "dfa89510-8344-479d-a586-a6691d114747")
 		(at 181.025 82.075)
@@ -23468,7 +23457,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical"
+	(footprint "SEM_Connector_JST:JST_XH_B3B-XH-AM_1x03_P2.50mm_Vertical"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "e1436580-dd93-45a2-9201-fb08a67507c2")
@@ -23966,7 +23955,7 @@
 			(uuid "a325426c-9a06-4c30-b0f3-460b1a040b6c")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_JST.3dshapes/JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_JST.3dshapes/JST_XH_B3B-XH-A_1x03_P2.50mm_Vertical.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23978,7 +23967,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e2ee3563-b66a-4a07-acb9-40140c5a48d2")
 		(at 133.3 70.15)
@@ -24193,7 +24182,7 @@
 			(uuid "d335ca06-2ae5-4ec8-b601-b4e0eddfd60d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24205,7 +24194,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "e69bc5b5-1a94-44ee-91e0-da0bd18bd4c1")
 		(at 199.9 58.05 90)
@@ -24420,7 +24409,7 @@
 			(uuid "279cc6b5-08cf-48b8-bbd0-d125b149647f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24432,7 +24421,7 @@
 			)
 		)
 	)
-	(footprint "Button_Switch_SMD:Panasonic_EVQPUJ_EVQPUA"
+	(footprint "SEM_Button_Switch_SMD:Panasonic_EVQPUJ_EVQPUA"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "e82c2e0d-3091-48eb-92c7-9944975720e9")
@@ -24693,7 +24682,7 @@
 			(uuid "897b10f8-858d-4f00-bf12-94056014469b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/EVQ-PUC02K.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Button_Switch_SMD.3dshapes/EVQ-PUC02K.stp"
 			(offset
 				(xyz 0 0.5 0)
 			)
@@ -24705,7 +24694,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "ea7a5172-a3b5-483b-a525-7fca3db0e759")
 		(at 148.5 83.35)
@@ -24818,7 +24807,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "eacd45ae-8d2c-4e88-84ce-52c450e0e97f")
 		(at 193.6 55.75 -90)
@@ -25046,7 +25035,7 @@
 			(uuid "af255d6b-f667-49ca-a0ad-8e2eae260c07")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25058,7 +25047,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ec4442bc-1d54-432c-ab9a-05abb527378a")
 		(at 144.15 92.1 -90)
@@ -25286,7 +25275,7 @@
 			(uuid "81331779-e9e4-443e-b6c2-cd9c33c9277e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25298,7 +25287,7 @@
 			)
 		)
 	)
-	(footprint "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+	(footprint "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 		(layer "F.Cu")
 		(uuid "ed7197be-0896-461f-957e-e7d87510e842")
 		(at 200.1 51.55)
@@ -25411,7 +25400,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "ee45e39f-8ee2-47ae-b409-86b9c47d0dda")
 		(at 193.5 49.25 90)
@@ -25626,7 +25615,7 @@
 			(uuid "cfe85383-9202-4d2d-aacc-50b24e1a445a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25638,7 +25627,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "fb5edb70-1c49-4051-b318-a450beff9169")
 		(at 175.8 84.35 -90)
@@ -25866,7 +25855,7 @@
 			(uuid "2b3e553c-a193-461b-a3d8-c3aafa9ee853")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -25878,7 +25867,7 @@
 			)
 		)
 	)
-	(footprint "Fuse:Fuse_1206_3216Metric"
+	(footprint "SEM_Fuse:Fuse_1206_3216Metric"
 		(layer "F.Cu")
 		(uuid "fd285a8d-8af0-4a69-a309-0ab047511ecd")
 		(at 139 73.95)
@@ -26094,7 +26083,7 @@
 			(uuid "cbc63c62-e1e0-4666-abf0-d7a03d26e1a7")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Fuse.3dshapes/Fuse_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)

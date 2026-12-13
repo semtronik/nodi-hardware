@@ -152,7 +152,7 @@
 			(outputdirectory "")
 		)
 	)
-	(footprint "MountingHole:MountingHole_2.7mm_M2.5"
+	(footprint "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "256ea485-b466-4c4e-8e3e-1bc456d0d145")
@@ -261,7 +261,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Capacitor_SMD:C_0603_1608Metric"
+	(footprint "SEM_Capacitor_SMD:C_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "2fd9cdbf-aefa-49bd-8c82-785302b38b9a")
 		(at 149.095 107.9 180)
@@ -476,7 +476,7 @@
 			(uuid "c475cdb6-e272-4732-af9d-ec0bf65f589f")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -488,7 +488,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+	(footprint "SEM_Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "30b4fdf1-5ed1-4533-9c40-54cd9fa7945f")
 		(at 133.1 92.5)
@@ -790,7 +790,7 @@
 			(uuid "a32b6180-3854-49cf-a930-105d767f8e4b")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/61300811821 (rev1).stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_PinSocket_2.54mm.3dshapes/61300811821 (rev1).stp"
 			(offset
 				(xyz 0 -9 4.2)
 			)
@@ -802,7 +802,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_2.7mm_M2.5"
+	(footprint "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "32d72390-1864-4ebf-b691-81d8b528e369")
@@ -911,7 +911,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0805_2012Metric"
+	(footprint "SEM_Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "434786c9-3651-4592-a2bd-f2ac848ff8c9")
 		(at 160 92.5 180)
@@ -1113,7 +1113,7 @@
 			(uuid "3570a37c-14f6-4d95-bef7-b2aa2ef4d959")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1125,7 +1125,7 @@
 			)
 		)
 	)
-	(footprint "RF_Lora:WioSX1262"
+	(footprint "SEM_RF_Lora:WioSX1262"
 		(layer "F.Cu")
 		(uuid "6328ed78-8161-4e30-acc2-8e0e47377fbe")
 		(at 144 98 90)
@@ -1425,7 +1425,7 @@
 			(uuid "e771046a-5d88-4679-ad5b-30854c3fca14")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/RF_Lora.3dshapes/Wio-SX1262.stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/RF_Lora.3dshapes/Wio-SX1262.stp"
 			(offset
 				(xyz -5.8 5.7 0.8)
 			)
@@ -1437,7 +1437,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "8187ebb3-3c26-42e0-b1d5-b268387ade57")
 		(at 144.27 108.4 -90)
@@ -1652,7 +1652,7 @@
 			(uuid "557ee17b-b73d-400e-aca3-c7f3778497ff")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1664,7 +1664,7 @@
 			)
 		)
 	)
-	(footprint "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+	(footprint "SEM_Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 		(layer "F.Cu")
 		(uuid "851aa437-f3a0-4fea-9da9-0f67a723c149")
 		(at 155.9 92.5)
@@ -1966,7 +1966,7 @@
 			(uuid "c36ec519-c74f-4e0b-93c7-65178a8f8432")
 		)
 		(embedded_fonts no)
-		(model "${KICAD8_3DMODEL_DIR}/Connector_PinSocket_2.54mm.3dshapes/61300811821 (rev1).stp"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_PinSocket_2.54mm.3dshapes/61300811821 (rev1).stp"
 			(offset
 				(xyz 0 -9 4.2)
 			)
@@ -1978,7 +1978,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0805_2012Metric"
+	(footprint "SEM_Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "85fca5e1-4348-4f14-b3f0-e2483de2a88c")
 		(at 129.1 105.2)
@@ -2180,7 +2180,7 @@
 			(uuid "c7c75378-4db1-4578-9176-69940d59765d")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2192,7 +2192,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "8a2c1a96-cad1-4a75-9f99-5cf1099e786f")
 		(at 139.67 108.4 90)
@@ -2407,7 +2407,7 @@
 			(uuid "bf99ef76-78e3-4442-8bf1-fed7e3a08c11")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2419,7 +2419,7 @@
 			)
 		)
 	)
-	(footprint "Board:BRD-MIKROE-S"
+	(footprint "SEM_Board:BRD-MIKROE-S"
 		(layer "F.Cu")
 		(uuid "9cb9399f-2870-4db9-882f-d90cccabbc7c")
 		(at 144 99.9)
@@ -2899,7 +2899,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "MountingHole:MountingHole_2.7mm_M2.5"
+	(footprint "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "9e21d2f7-eb5f-4773-9b59-e69b85919b7d")
@@ -3008,7 +3008,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Resistor_SMD:R_0603_1608Metric"
+	(footprint "SEM_Resistor_SMD:R_0603_1608Metric"
 		(layer "F.Cu")
 		(uuid "a6591f09-1886-418c-9d09-57aa18504b69")
 		(at 145.97 108.4 90)
@@ -3223,7 +3223,7 @@
 			(uuid "1316fd57-8b9e-4aaf-b0f7-19f3ae22a88e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3235,7 +3235,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0805_2012Metric"
+	(footprint "SEM_Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "c0f79984-3966-4eb7-9918-1e3fcb105854")
 		(at 129.1 102.7)
@@ -3437,7 +3437,7 @@
 			(uuid "1db82f69-e36c-4006-aff9-8a06d979483a")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3449,7 +3449,7 @@
 			)
 		)
 	)
-	(footprint "Resistor_SMD:R_0805_2012Metric"
+	(footprint "SEM_Resistor_SMD:R_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "c4a0e5bf-f470-4344-94b2-60bde2fb2e5d")
 		(at 129 92.5)
@@ -3651,7 +3651,7 @@
 			(uuid "c0367c6e-ac60-406d-b709-c283a98f034e")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Resistor_SMD.3dshapes/R_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3663,7 +3663,7 @@
 			)
 		)
 	)
-	(footprint "Capacitor_SMD:C_0805_2012Metric"
+	(footprint "SEM_Capacitor_SMD:C_0805_2012Metric"
 		(layer "F.Cu")
 		(uuid "d3299ed0-5086-4122-9f43-677b69f0ffa1")
 		(at 149.095 110.4 180)
@@ -3878,7 +3878,7 @@
 			(uuid "6955b06d-90e1-41cc-9cad-897ea735f1d2")
 		)
 		(embedded_fonts no)
-		(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Capacitor_SMD.3dshapes/C_0805_2012Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3890,7 +3890,7 @@
 			)
 		)
 	)
-	(footprint "MountingHole:MountingHole_2.7mm_M2.5"
+	(footprint "SEM_MountingHole:MountingHole_2.7mm_M2.5"
 		(locked yes)
 		(layer "F.Cu")
 		(uuid "d8772bfb-abbc-48b1-895c-7356ab5dc588")
@@ -3999,7 +3999,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "Connector_PinHeader_2.00mm:PinHeader_2x10_P2.00mm_Vertical"
+	(footprint "SEM_Connector_PinHeader_2.00mm:PinHeader_2x10_P2.00mm_Vertical"
 		(locked yes)
 		(layer "B.Cu")
 		(uuid "e85343bd-dea5-42ca-a8b3-25f12cda947c")
@@ -4440,7 +4440,7 @@
 			(uuid "1be6d0e2-cf80-4e6d-b0b2-543ea5ebc7ff")
 		)
 		(embedded_fonts no)
-		(model "${KICAD10_3DMODEL_DIR}/Connector_PinHeader_2.00mm.3dshapes/PinHeader_2x10_P2.00mm_Vertical.step"
+		(model "${SEMTRONIK_KICAD_LIBS}/3dmodels/Connector_PinHeader_2.00mm.3dshapes/PinHeader_2x10_P2.00mm_Vertical.step"
 			(offset
 				(xyz -1 9 0)
 			)

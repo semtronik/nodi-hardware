@@ -44,7 +44,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(property "Footprint" "SEM_Capacitor_SMD:C_0603_1608Metric"
 				(at 0.254 -20.828 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -221,7 +221,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(property "Footprint" "SEM_Capacitor_SMD:C_0805_2012Metric"
 				(at 0.254 -20.828 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -392,7 +392,7 @@
 					(justify top)
 				)
 			)
-			(property "Footprint" "Connector_Molex:522710679"
+			(property "Footprint" "SEM_Connector_Molex:522710679"
 				(at 0.508 -22.606 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -637,7 +637,7 @@
 					(justify top)
 				)
 			)
-			(property "Footprint" "Connector_Molex:54132-4062_1"
+			(property "Footprint" "SEM_Connector_Molex:54132-4062_1"
 				(at 0 -74.168 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1495,7 +1495,7 @@
 					(justify top)
 				)
 			)
-			(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+			(property "Footprint" "SEM_Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 				(at -19.304 -24.892 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1745,7 +1745,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 				(at 4.826 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1907,7 +1907,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 				(at 4.826 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2060,7 +2060,7 @@
 					)
 				)
 			)
-			(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+			(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 				(at 0.254 -12.192 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -6254,7 +6254,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "SEM_Capacitor_SMD:C_0603_1608Metric"
 			(at 166.624 232.918 0)
 			(hide yes)
 			(show_name no)
@@ -6367,7 +6367,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 137.414 137.922 0)
 			(hide yes)
 			(show_name no)
@@ -6521,7 +6521,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 124.714 92.202 0)
 			(hide yes)
 			(show_name no)
@@ -6676,7 +6676,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 355.854 80.772 0)
 			(hide yes)
 			(show_name no)
@@ -6753,7 +6753,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 150.114 137.922 0)
 			(hide yes)
 			(show_name no)
@@ -6830,7 +6830,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 119.634 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -7176,7 +7176,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 156.464 236.982 0)
 			(hide yes)
 			(show_name no)
@@ -7409,7 +7409,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 143.764 137.922 0)
 			(hide yes)
 			(show_name no)
@@ -7487,7 +7487,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "SEM_Capacitor_SMD:C_0603_1608Metric"
 			(at 128.524 179.578 0)
 			(hide yes)
 			(show_name no)
@@ -7602,7 +7602,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Connector_Molex:522710679"
+		(property "Footprint" "SEM_Connector_Molex:522710679"
 			(at 281.178 52.324 0)
 			(hide yes)
 			(show_name no)
@@ -7803,7 +7803,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 349.504 80.772 0)
 			(hide yes)
 			(show_name no)
@@ -7879,7 +7879,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 176.276 237.49 90)
 			(hide yes)
 			(show_name no)
@@ -7980,7 +7980,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 161.036 233.68 90)
 			(hide yes)
 			(show_name no)
@@ -8171,7 +8171,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "SEM_Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 175.006 252.222 0)
 			(hide yes)
 			(show_name no)
@@ -8374,7 +8374,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "SEM_Capacitor_SMD:C_0805_2012Metric"
 			(at 119.634 179.578 0)
 			(hide yes)
 			(show_name no)
@@ -8487,7 +8487,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
+		(property "Footprint" "SEM_TestPoint:TestPoint_THTPad_D1.0mm_Drill0.5mm"
 			(at 131.064 137.922 0)
 			(hide yes)
 			(show_name no)
@@ -8565,7 +8565,7 @@
 				(justify top)
 			)
 		)
-		(property "Footprint" "Connector_Molex:54132-4062_1"
+		(property "Footprint" "SEM_Connector_Molex:54132-4062_1"
 			(at 179.07 180.848 0)
 			(hide yes)
 			(show_name no)
@@ -8867,7 +8867,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 317.246 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -9214,7 +9214,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "SEM_Capacitor_SMD:C_0603_1608Metric"
 			(at 329.184 80.518 0)
 			(hide yes)
 			(show_name no)

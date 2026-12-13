@@ -36,7 +36,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Board:BRD-MIKROE-S"
+			(property "Footprint" "SEM_Board:BRD-MIKROE-S"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -264,7 +264,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(property "Footprint" "SEM_Capacitor_SMD:C_0603_1608Metric"
 				(at 0.254 -20.828 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -441,7 +441,7 @@
 					(justify left)
 				)
 			)
-			(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+			(property "Footprint" "SEM_Capacitor_SMD:C_0805_2012Metric"
 				(at 0.254 -20.828 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -614,7 +614,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_2x10_P2.00mm_Vertical"
+			(property "Footprint" "SEM_Connector_PinHeader_2.00mm:PinHeader_2x10_P2.00mm_Vertical"
 				(at -0.254 -27.432 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1305,7 +1305,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+			(property "Footprint" "SEM_Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 				(at 0 -23.876 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1657,7 +1657,7 @@
 					(justify left top)
 				)
 			)
-			(property "Footprint" "RF_Lora:WioSX1262"
+			(property "Footprint" "SEM_RF_Lora:WioSX1262"
 				(at 26.67 -94.92 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1988,7 +1988,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+			(property "Footprint" "SEM_Resistor_SMD:R_0805_2012Metric"
 				(at 4.826 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2139,7 +2139,7 @@
 					)
 				)
 			)
-			(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 				(at 4.826 0 90)
 				(show_name no)
 				(do_not_autoplace no)
@@ -4718,7 +4718,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
+		(property "Footprint" "SEM_Capacitor_SMD:C_0805_2012Metric"
 			(at 153.924 141.478 0)
 			(hide yes)
 			(show_name no)
@@ -4830,7 +4830,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 200.406 87.63 90)
 			(hide yes)
 			(show_name no)
@@ -5405,7 +5405,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Board:BRD-MIKROE-S"
+		(property "Footprint" "SEM_Board:BRD-MIKROE-S"
 			(at 83.82 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -5710,7 +5710,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+		(property "Footprint" "SEM_Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 			(at 97.79 182.626 0)
 			(hide yes)
 			(show_name no)
@@ -5829,7 +5829,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0805_2012Metric"
 			(at 64.77 118.364 90)
 			(hide yes)
 			(show_name no)
@@ -5931,7 +5931,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinHeader_2.00mm:PinHeader_2x10_P2.00mm_Vertical"
+		(property "Footprint" "SEM_Connector_PinHeader_2.00mm:PinHeader_2x10_P2.00mm_Vertical"
 			(at 85.344 96.012 0)
 			(hide yes)
 			(show_name no)
@@ -6086,7 +6086,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0805_2012Metric"
 			(at 64.77 129.794 90)
 			(hide yes)
 			(show_name no)
@@ -6187,7 +6187,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0805_2012Metric"
 			(at 64.77 134.874 90)
 			(hide yes)
 			(show_name no)
@@ -6523,7 +6523,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "SEM_Capacitor_SMD:C_0603_1608Metric"
 			(at 166.624 141.478 0)
 			(hide yes)
 			(show_name no)
@@ -6948,7 +6948,7 @@
 				(justify left top)
 			)
 		)
-		(property "Footprint" "RF_Lora:WioSX1262"
+		(property "Footprint" "SEM_RF_Lora:WioSX1262"
 			(at 240.03 188.9 0)
 			(hide yes)
 			(show_name no)
@@ -7235,7 +7235,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0805_2012Metric"
 			(at 64.77 123.444 90)
 			(hide yes)
 			(show_name no)
@@ -7336,7 +7336,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 195.326 120.65 90)
 			(hide yes)
 			(show_name no)
@@ -7759,7 +7759,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
+		(property "Footprint" "SEM_Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical"
 			(at 69.85 182.626 0)
 			(hide yes)
 			(show_name no)
@@ -8033,7 +8033,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "SEM_Resistor_SMD:R_0603_1608Metric"
 			(at 208.026 87.63 90)
 			(hide yes)
 			(show_name no)
