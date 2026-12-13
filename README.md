@@ -48,6 +48,10 @@ repository, [`semtronik-kicad-libs`](https://github.com/semtronik/semtronik-kica
    environment variable `SEMTRONIK_KICAD_LIBS` pointing to your local
    clone.
 
+Without the library, the projects still open and every fab output can be
+regenerated: schematics and boards embed their own copy of each symbol and
+footprint. Only the 3D models and library updates need it.
+
 ## Reading a file name
 
 Every file is fully qualified, so it can be sent to a fab or a printer on its
